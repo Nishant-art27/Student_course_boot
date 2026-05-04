@@ -1,0 +1,16 @@
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/repository/StudentRepository.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/controller/CourseController.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/entity/Student.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/exception/CourseNotFoundException.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/dto/StudentCourseDTO.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/service/CourseService.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/config/DataSeeder.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/service/StudentService.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/StudentCourseApplication.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/entity/Course.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/controller/HomeController.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/controller/StudentController.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/exception/DuplicateCourseCodeException.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/repository/CourseRepository.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/exception/StudentNotFoundException.java
+/Users/nishant/Desktop/Student_course_boot/src/main/java/com/sst/studentcourse/exception/DuplicateEmailException.java
