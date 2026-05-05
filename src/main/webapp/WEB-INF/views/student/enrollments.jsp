@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Enrollments | Student-Course Manager</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/WEB-INF/views/style.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
 </head>
 <body>
 
